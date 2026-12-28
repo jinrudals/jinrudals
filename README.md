@@ -1,4 +1,8 @@
-<h1 align="center">Hi, I'm jinrudals 👋</h1>
+<h1 align="center">Hi, I'm Benjamin Jin 👋</h1>
+
+<p align="center">
+  <sub>Gyeongmin Jin · <code>@jinrudals</code></sub>
+</p>
 
 <p align="center">
   Developer who enjoys building things and writing about them.
